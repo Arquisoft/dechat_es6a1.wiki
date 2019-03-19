@@ -5,4 +5,4 @@ We have decided to make the following:
 * Travis
 * Fix bugs
 * Modify the CSS
-
+* Refactor code
